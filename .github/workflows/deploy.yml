@@ -1,7 +1,7 @@
 name: Test deploy
 on:
   push:
-    branches: [ main, git-annex, tests]
+    branches: [ main, git-annex, tests, algonauts2027]
   pull_request:
     branches: [ main ]
   workflow_dispatch:
